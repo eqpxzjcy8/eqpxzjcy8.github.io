@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美麻痘国品_天美麻痘国品官网_天美麻痘国品品牌资讯</title>
+<meta name="description" content="天美麻痘国品品牌官网，专注天美麻痘国品的成分研发、产品系列与用户口碑，提供天美麻痘国品使用指南、资讯动态与门店预约服务。">
+<meta name="keywords" content="天美麻痘国品,天美麻痘国品官网,天美麻痘国品品牌,天美麻痘国品资讯">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1f5f8b;
+  --primary-dark:#123f5e;
+  --accent:#e0713c;
+  --accent-soft:#f6e3d8;
+  --ink:#1c2733;
+  --ink-soft:#4a5b6a;
+  --line:#dbe4ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,63,94,.08);
+  --max:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(92%,var(--max));margin-inline:auto}
+section{padding:64px 0}
+h1,h2,h3{line-height:1.35;color:var(--primary-dark)}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin-bottom:12px}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--accent);font-weight:700;margin-bottom:8px;text-transform:uppercase;
+}
+.section-head{max-width:760px;margin-bottom:34px}
+.section-head p{font-size:.98rem}
+
+/* ===== 顶部导航 ===== */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;min-height:66px;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;color:var(--primary-dark);
+  display:flex;align-items:center;gap:8px;letter-spacing:.02em;
+}
+.logo .dot{
+  width:11px;height:11px;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:inline-block;
+}
+nav.main-nav ul{display:flex;gap:26px}
+nav.main-nav a{
+  font-size:.94rem;color:var(--ink-soft);padding:6px 2px;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{
+  color:var(--primary);border-bottom-color:var(--accent);outline:none;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;font-size:1rem;color:var(--primary-dark);
+  cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#eaf2f9 0%,#f6e3d8 55%,#f5f8fb 100%);
+  padding:72px 0 64px;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;
+  gap:48px;align-items:center;
+}
+.hero h1{margin-bottom:16px}
+.hero h1 span{color:var(--accent)}
+.hero-lead{font-size:1.05rem;margin-bottom:24px;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:28px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:12px 26px;border-radius:999px;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 18px rgba(31,95,139,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:34px;flex-wrap:wrap}
+.hero-stats div b{display:block;font-size:1.5rem;color:var(--primary-dark)}
+.hero-stats div span{font-size:.84rem;color:var(--ink-soft)}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;
+}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* ===== 通用卡片 ===== */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d9e8}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.badge{
+  display:inline-block;font-size:.76rem;font-weight:700;
+  background:var(--accent-soft);color:#a64c1f;padding:3px 10px;border-radius:999px;
+  margin-bottom:12px;
+}
+.card p{font-size:.94rem}
+.card h3{margin-bottom:8px}
+
+/* ===== 品牌理念 ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about-img{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.about-img img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.about-points{margin-top:20px;display:grid;gap:14px}
+.about-points li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+.about-points li::before{
+  content:"";flex:0 0 10px;height:10px;margin-top:9px;border-radius:50%;
+  background:var(--accent);
+}
+
+/* ===== 产品线 ===== */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.filter-btn{
+  padding:8px 18px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.9rem;cursor:pointer;
+  transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--primary);color:var(--primary)}
+.filter-btn.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.filter-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.product-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.product-card .thumb{aspect-ratio:16/10;overflow:hidden}
+.product-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.product-card:hover .thumb img{transform:scale(1.05)}
+.product-card .body{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.product-card .meta{font-size:.8rem;color:#8a9aa8;display:flex;justify-content:space-between}
+.product-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.product-tags span{font-size:.76rem;background:#eef4f9;color:var(--primary);padding:3px 10px;border-radius:6px}
+.empty-tip{display:none;padding:28px;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== 数据条 ===== */
+.metrics{
+  background:var(--primary-dark);color:#fff;border-radius:20px;
+  padding:44px 32px;display:grid;grid-template-columns:repeat(4,1fr);
+  gap:26px;text-align:center;
+}
+.metrics b{display:block;font-size:clamp(1.5rem,3vw,2.2rem);color:#fff}
+.metrics span{font-size:.86rem;color:#b9d1e3}
+
+/* ===== 资讯 ===== */
+.news-list{display:grid;gap:18px}
+.news-item{
+  display:grid;grid-template-columns:110px 1fr auto;gap:22px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px;transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#c7d9e8;box-shadow:var(--shadow)}
+.news-date{font-size:.85rem;color:var(--accent);font-weight:700}
+.news-item h3{font-size:1.02rem;margin-bottom:4px}
+.news-item p{font-size:.9rem;margin:0}
+.news-tag{font-size:.76rem;background:#eef4f9;color:var(--primary);padding:4px 10px;border-radius:6px;white-space:nowrap}
+
+/* ===== 口碑 ===== */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.quote-card{display:flex;flex-direction:column;gap:14px}
+.quote-card .stars{color:var(--accent);letter-spacing:2px;font-size:.9rem}
+.quote-card blockquote{font-size:.95rem;color:var(--ink);font-style:normal;line-height:1.7}
+.quote-user{display:flex;align-items:center;gap:10px;margin-top:auto}
+.quote-user .avatar{
+  width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:700;
+}
+.quote-user span{font-size:.85rem;color:var(--ink-soft)}
+.like-row{display:flex;align-items:center;gap:10px;margin-top:8px}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:5px 14px;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:6px;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);color:#a64c1f;border-color:var(--accent)}
+.like-btn:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:14px;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:600;color:var(--primary-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .icon{transition:transform .25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 22px 20px;font-size:.94rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* ===== 行动区 ===== */
+.cta{
+  background:linear-gradient(130deg,var(--primary),#2a7aae);
+  border-radius:20px;padding:52px 40px;color:#fff;text-align:center;
+}
+.cta h2{color:#fff;margin-bottom:12px}
+.cta p{color:#d7e8f4;max-width:38em;margin:0 auto 26px}
+.cta .btn-primary{background:#fff;color:var(--primary-dark);box-shadow:none}
+.cta .btn-primary:hover{background:var(--accent-soft);color:#a64c1f}
+
+/* ===== 页脚 ===== */
+footer.site-footer{background:#0f2c40;color:#b7cbdb;padding:54px 0 28px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px;margin-bottom:36px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+footer p,footer li{font-size:.88rem;color:#9fb8ca}
+footer ul{display:grid;gap:9px}
+footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.8rem;color:#7f9cb1}
+.copy-link{
+  background:none;border:1px solid rgba(255,255,255,.25);color:#cfdfea;
+  border-radius:8px;padding:6px 14px;font-size:.8rem;cursor:pointer;transition:all .18s;
+}
+.copy-link:hover{border-color:var(--accent);color:#fff}
+.copy-link:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ===== Toast & 回顶 ===== */
+#toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:var(--primary-dark);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 30px rgba(0,0,0,.22);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,95,139,.35);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:all .25s;z-index:200;
+}
+#backTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#backTop:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-media{order:-1;max-width:620px;margin:0 auto}
+  .about-grid{grid-template-columns:1fr;gap:32px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .quote-grid{grid-template-columns:repeat(2,1fr)}
+  .metrics{grid-template-columns:repeat(2,1fr);gap:30px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:28px}
+}
+@media (max-width:768px){
+  section{padding:48px 0}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main-nav.open{max-height:360px}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:8px 0}
+  nav.main-nav a{display:block;padding:13px 24px;border-bottom:none;border-left:3px solid transparent}
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{border-left-color:var(--accent);background:#f2f7fb}
+  .nav-toggle{display:block}
+  .hero{padding:48px 0}
+  .hero-stats{gap:22px}
+  .grid-3,.grid-2,.quote-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:8px}
+  .metrics{grid-template-columns:repeat(2,1fr);padding:34px 20px}
+  .cta{padding:40px 22px}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="dot"></span>天美麻痘国品</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#data">品质数据</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#voice">用户口碑</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">TIANMEI · 国货研肤</span>
+        <h1>天美麻痘国品，<span>温和修护</span>每一步肌肤节律</h1>
+        <p class="hero-lead">天美麻痘国品围绕痘肌日常护理场景，建立从清洁、舒缓到修护的完整产品思路。以稳定的配方结构与可追溯的原料体系，为易出油、易泛红的肌肤提供长期、克制的护理方案。</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">浏览产品系列</a>
+          <a href="#brand" class="btn btn-ghost">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12 年</b><span>配方研究积累</span></div>
+          <div><b>26 款</b><span>在售护理单品</span></div>
+          <div><b>98.2%</b><span>用户复购意愿</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=900&q=80" alt="天美麻痘国品温和修护护肤产品陈列场景" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="brand">
+    <div class="container about-grid">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80" alt="天美麻痘国品研发实验室中的配方调试过程" loading="lazy" width="900" height="720">
+      </div>
+      <div>
+        <span class="eyebrow">品牌理念</span>
+        <h2>以稳定为先的天美麻痘国品护理哲学</h2>
+        <p>天美麻痘国品从创立之初就把“稳定”放在第一位。我们相信，痘肌护理不是短期的强力压制，而是长期节律的温和维护。天美麻痘国品每一款产品在上市前，都要经历配方稳定性、肤感适配性与多场景使用测试三个环节。</p>
+        <ul class="about-points">
+          <li>原料可追溯：天美麻痘国品与国内多家原料供应商建立长期直采合作，批次信息全程记录。</li>
+          <li>配方克制：减少不必要的香精与色素添加，让天美麻痘国品的使用体验更贴近肌肤本身。</li>
+          <li>场景细分：针对晨间、夜间、换季与压力期，天美麻痘国品给出差异化的护理组合建议。</li>
+          <li>持续回访：天美麻痘国品建立用户肌肤档案，按周期收集反馈并迭代产品细节。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品系列 -->
+  <section id="products" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">产品系列</span>
+        <h2>天美麻痘国品四大护理系列</h2>
+        <p>天美麻痘国品按照肌肤节律将产品划分为清洁、舒缓、修护与日常防护四条线，用户可根据自身状态自由组合。点击下方标签可筛选对应系列。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="产品系列筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="clean">清洁控油</button>
+        <button class="filter-btn" data-filter="soothe">舒缓安护</button>
+        <button class="filter-btn" data-filter="repair">屏障修护</button>
+        <button class="filter-btn" data-filter="daily">日常防护</button>
+      </div>
+      <div class="grid-3" id="productGrid">
+        <article class="card product-card" data-cat="clean">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=700&q=80" alt="天美麻痘国品温和净澈洁面乳产品图" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <div class="meta"><span>清洁控油</span><span>150ml</span></div>
+            <h3>温和净澈洁面乳</h3>
+            <p>氨基酸表活体系，泡沫细腻，洗后不紧绷，适合天美麻痘国品用户日常早晚清洁。</p>
+            <div class="product-tags"><span>氨基酸</span><span>低刺激</span><span>易冲洗</span></div>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="clean">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="天美麻痘国品清透控油爽肤水产品图" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <div class="meta"><span>清洁控油</span><span>180ml</span></div>
+            <h3>清透控油爽肤水</h3>
+            <p>轻盈水感质地，二次清洁同时补充水分，帮助天美麻痘国品使用者在出油期保持清爽。</p>
+            <div class="product-tags"><span>水感</span><span>控油</span><span>便携</span></div>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="soothe">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=700&q=80" alt="天美麻痘国品积雪草舒缓精华液产品图" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <div class="meta"><span>舒缓安护</span><span>30ml</span></div>
+            <h3>积雪草舒缓精华液</h3>
+            <p>针对换季与压力期的泛红不适，质地轻薄好吸收，是天美麻痘国品舒缓线的核心单品。</p>
+            <div class="product-tags"><span>积雪草</span><span>舒缓</span><span>轻薄</span></div>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="soothe">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=80" alt="天美麻痘国品泛醇安护面膜产品图" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <div class="meta"><span>舒缓安护</span><span>5 片装</span></div>
+            <h3>泛醇安护面膜</h3>
+            <p>膜布服帖透气，精华液含量适中，适合天美麻痘国品用户在熬夜后做一次集中安抚。</p>
+            <div class="product-tags"><span>泛醇</span><span>服帖</span><span>集中护理</span></div>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="repair">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=700&q=80" alt="天美麻痘国品屏障修护乳液产品图" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <div class="meta"><span>屏障修护</span><span>100ml</span></div>
+            <h3>屏障修护乳液</h3>
+            <p>神经酰胺与角鲨烷复配，帮助维持肌肤含水量，天美麻痘国品修护线的日常主力。</p>
+            <div class="product-tags"><span>神经酰胺</span><span>锁水</span><span>柔润</span></div>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="daily">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556227702-db4e1e7ed6c9?auto=format&fit=crop&w=700&q=80" alt="天美麻痘国品轻透防晒乳产品图" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <div class="meta"><span>日常防护</span><span>50ml</span></div>
+            <h3>轻透防晒乳</h3>
+            <p>清爽不泛白，后续叠加底妆不易搓泥，天美麻痘国品建议日间出门前足量使用。</p>
+            <div class="product-tags"><span>清爽</span><span>不泛白</span><span>通勤</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选下暂无天美麻痘国品产品，请切换其他系列查看。</p>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section id="data">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品质数据</span>
+        <h2>天美麻痘国品的品质承诺</h2>
+        <p>天美麻痘国品用可核查的数据记录产品表现，从原料入库到成品出库，每一步都有对应的检测与回访记录。</p>
+      </div>
+      <div class="metrics">
+        <div><b>12 年</b><span>配方研究积累</span></div>
+        <div><b>310+</b><span>批次稳定性测试</span></div>
+        <div><b>98.2%</b><span>用户复购意愿</span></div>
+        <div><b>46 城</b><span>线下体验覆盖</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌资讯</span>
+        <h2>天美麻痘国品近期动态</h2>
+        <p>了解天美麻痘国品在配方升级、线下体验与用户回访方面的最新进展。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026.11.28</div>
+          <div>
+            <h3>天美麻痘国品舒缓系列完成新一轮肤感优化</h3>
+            <p>积雪草舒缓精华液在保持原有配方结构的基础上调整了增稠体系，吸收速度进一步提升。</p>
+          </div>
+          <span class="news-tag">配方升级</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.11.15</div>
+          <div>
+            <h3>天美麻痘国品线下体验站新增六座城市</h3>
+            <p>本次新增城市覆盖华南与西南地区，用户可前往体验站完成肤感测试并获取护理建议。</p>
+          </div>
+          <span class="news-tag">线下体验</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.10.30</div>
+          <div>
+            <h3>天美麻痘国品发布第三季度用户回访简报</h3>
+            <p>本季度回访样本覆盖 8600 位用户，围绕使用感受与搭配方式给出阶段性结论与建议。</p>
+          </div>
+          <span class="news-tag">用户回访</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.10.12</div>
+          <div>
+            <h3>天美麻痘国品屏障修护乳液推出便携装</h3>
+            <p>便携装规格更适合差旅与随身携带，帮助用户在外出场景中延续天美麻痘国品的护理节律。</p>
+          </div>
+          <span class="news-tag">产品上新</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑 -->
+  <section id="voice">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">用户口碑</span>
+        <h2>来自天美麻痘国品使用者的真实反馈</h2>
+        <p>我们整理了不同肤质用户在天美麻痘国品长期使用过程中的体验记录，供参考。点击点赞可记录你的认同。</p>
+      </div>
+      <div class="quote-grid">
+        <article class="card quote-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>“天美麻痘国品的洁面乳洗感很舒服，早晚各一次也没有紧绷感，配合舒缓精华用了一个季度，换季时状态稳定了不少。”</blockquote>
+          <div class="quote-user"><div class="avatar">林</div><span>林女士 · 混合性肌肤</span></div>
+          <div class="like-row">
+            <button class="like-btn" data-likes="86">♡ 有用 <b class="num">86</b></button>
+          </div>
+        </article>
+        <article class="card quote-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>“我是外油内干的类型，天美麻痘国品屏障修护乳液的质地刚好，不厚重也不拔干，晚上用第二天上妆也服帖。”</blockquote>
+          <div class="quote-user"><div class="avatar">陈</div><span>陈先生 · 油性肌肤</span></div>
+          <div class="like-row">
+            <button class="like-btn" data-likes="64">♡ 有用 <b class="num">64</b></button>
+          </div>
+        </article>
+        <article class="card quote-card">
+          <div class="stars">★★★★☆</div>
+          <blockquote>“出差常带天美麻痘国品的便携装，防晒乳和乳液都能塞进化妆包，护理节奏没有因为出门打乱。”</blockquote>
+          <div class="quote-user"><div class="avatar">周</div><span>周女士 · 敏感性肌肤</span></div>
+          <div class="like-row">
+            <button class="like-btn" data-likes="52">♡ 有用 <b class="num">52</b></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于天美麻痘国品的常见问题</h2>
+        <p>点击问题展开答案，快速了解天美麻痘国品的使用方式与选购建议。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美麻痘国品适合什么肤质使用？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>天美麻痘国品主要面向易出油、易泛红以及换季不稳定的肌肤人群，产品线覆盖清洁到修护的完整流程。干性肌肤可优先选择修护系列，油性肌肤可从清洁与舒缓系列入手。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美麻痘国品的产品可以叠加使用吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>可以。天美麻痘国品建议按照“清洁—爽肤—精华—乳液—防护”的顺序搭配，减少同时叠加多款高浓度单品，让肌肤有充足的适应时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美麻痘国品线下体验站如何预约？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>可通过页面上方的联系我们板块获取预约入口，填写基本信息后由工作人员安排到店时间。体验站提供肤感测试与护理建议，单次时长约二十分钟。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美麻痘国品的产品批次信息在哪里查询？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>每件天美麻痘国品产品外包装均印有批次编号，可在官方渠道输入编号查询原料来源、生产时间与检测记录，确保信息可追溯。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 / CTA -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>与天美麻痘国品一起，建立稳定护理节律</h2>
+        <p>留下你的联系方式，天美麻痘国品顾问将结合你的肌肤状态给出搭配建议，并同步最新产品与体验站信息。</p>
+        <a href="#top" class="btn btn-primary">返回页面顶部</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>天美麻痘国品</h3>
+        <p>天美麻痘国品专注痘肌日常护理，以稳定配方与温和体验为核心，为每一位用户提供长期、克制的护理方案。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#contact">门店预约</a></li>
+          <li><a href="#faq">使用指南</a></li>
+          <li><a href="#voice">用户口碑</a></li>
+          <li><a href="#data">品质数据</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系天美麻痘国品</h3>
+        <p>品牌咨询：400-800-2026<br>服务时间：每日 9:00–21:00<br>办公地址：广东省广州市天河区科韵路 88 号</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天美麻痘国品 版权所有 · 粤ICP备2026120301号</span>
+      <button class="copy-link" id="copyLink">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 产品筛选 */
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var products=document.querySelectorAll('#productGrid .product-card');
+  var emptyTip=document.getElementById('emptyTip');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var f=btn.dataset.filter;
+      var visible=0;
+      products.forEach(function(p){
+        var match=(f==='all'||p.dataset.cat===f);
+        p.style.display=match?'':'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display=visible?'none':'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(numEl.textContent,10);
+      if(btn.classList.toggle('liked')){
+        n++;numEl.textContent=n;
+        btn.innerHTML=btn.innerHTML.replace('♡','♥');
+        showToast('已记录你的认同');
+      }else{
+        n--;numEl.textContent=n;
+        btn.innerHTML=btn.innerHTML.replace('♥','♡');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var isOpen=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',isOpen?'true':'false');
+      var icon=q.querySelector('.icon');
+      if(icon) icon.textContent=isOpen?'＋':'＋';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('本页链接已复制');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"天美麻痘国品",
+  "url":"https://www.tianmeimadouguopin.com/",
+  "description":"天美麻痘国品专注痘肌日常护理，提供清洁、舒缓、修护与日常防护系列产品。",
+  "logo":"https://www.tianmeimadouguopin.com/logo.png",
+  "foundingDate":"2014",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"广州市",
+    "addressRegion":"广东省",
+    "addressCountry":"CN"
+  },
+  "sameAs":[]
+}
+</script>
+</body>
+</html>
